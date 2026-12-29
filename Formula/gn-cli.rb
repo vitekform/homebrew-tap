@@ -1,6 +1,6 @@
 # Template for the Homebrew formula in the tap (github.com/vitekform/homebrew-tap,
 # Formula/gn-cli.rb). The homebrew job in .github/workflows/gn-cli.yml fills in
-# 2.3.1 and the @SHA256_*@ placeholders from the published rsys release and
+# 2.3.2 and the @SHA256_*@ placeholders from the published rsys release and
 # pushes the result, with LICENSE from this folder, to the tap on every
 # gn-cli-v* tag; don't edit the tap's copies.
 #
@@ -10,25 +10,25 @@ class GnCli < Formula
   desc "Command-line client for the nextgen API"
   # Source, issues and build instructions live in the standalone repository.
   homepage "https://github.com/vitekform/gn-cli"
-  version "2.3.1"
+  version "2.3.2"
   # MIT with an additional User-Agent condition; not the unmodified SPDX MIT licence.
   license :cannot_represent
 
   on_macos do
     # One universal binary (Apple Silicon and Intel), also published as gn-cli-macos-x64.
-    url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.1/gn-cli-macos-arm64"
-    sha256 "6882464c774016fe48ab46226ad5ff9ab439272feac95831da1f44f7c6555285"
+    url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.2/gn-cli-macos-arm64"
+    sha256 "d0c5259b3349470f3f9b48d7f6edaf8763d847ee273b60cf7b2e687a043dc99e"
   end
 
   on_linux do
     # The Linux binaries link the system libcurl (libcurl4) dynamically.
     on_intel do
-      url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.1/gn-cli-linux-x64"
-      sha256 "a19a6d276d5669edd353e10dcf9175233c4d680b1caaf32a80b7efa7f3041162"
+      url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.2/gn-cli-linux-x64"
+      sha256 "6540166fa093f4ab777de8f7e07550722ceb4ea7a2e53454f1b007f89385a30c"
     end
     on_arm do
-      url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.1/gn-cli-linux-arm64"
-      sha256 "92db723364475a8baefeb585ce7c3fd67ced33175451c31f808a3c0214e3d324"
+      url "https://rsys.ganamaga.me/gn-cli/public/v/2.3.2/gn-cli-linux-arm64"
+      sha256 "ad03ac3f2a719abf09de01e8a6e477ef0aa6b2d9a0b6a4c2d4a84cd959a7828e"
     end
   end
 
